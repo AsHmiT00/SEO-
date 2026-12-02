@@ -1,0 +1,45 @@
+[project]
+name = "content-agent"
+version = "0.1.0"
+description = "AI content generation pipeline for TiquetesDeVuelos.com"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "anthropic>=0.18.0",
+    "openai>=1.0.0",
+    "tenacity>=8.0.0",
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "loguru>=0.7.0",
+    "httpx>=0.25.0",
+    "beautifulsoup4>=4.12.0",
+    "requests>=2.31.0",
+    # Dashboard backend (src/content_agent/dashboard/) -- these were used by
+    # api.py and docx_export.py but missing from this list, so a fresh
+    # `pip install -e .` couldn't actually run the dashboard until now.
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.29.0",
+    "python-docx>=1.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+addopts = "-v --tb=short --strict-markers"
+
+[project.scripts]
+content-agent = "content_agent.cli:app"

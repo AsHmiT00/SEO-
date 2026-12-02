@@ -1,0 +1,57 @@
+body{
+
+    margin:0;
+
+    background:#f5f5f5;
+
+    font-family:Arial,sans-serif;
+
+}
+
+.container{
+
+    width:700px;
+
+    margin:80px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+}
+
+h1{
+
+    margin-top:0;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:14px;
+
+    font-size:16px;
+
+    margin-top:20px;
+
+    box-sizing:border-box;
+
+}
+
+button{
+
+    margin-top:20px;
+
+    padding:14px 30px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}

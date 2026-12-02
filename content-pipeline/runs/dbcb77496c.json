@@ -1,0 +1,42 @@
+{
+  "run_id": "dbcb77496c",
+  "status": "failed",
+  "current_stage_index": 0,
+  "brief": {
+    "topic": "Flights from Bogotá to Miami",
+    "target_keyword": "Flights from Bogotá to Miami",
+    "page_type": "route_landing_page",
+    "target_country": "Colambia",
+    "language": "es",
+    "business_goal": " prices, schedules and complete guide",
+    "target_audience": null,
+    "notes": null,
+    "origin_iata": "BOG",
+    "destination_iata": "MIA",
+    "content_format": "unstructured"
+  },
+  "research": null,
+  "flight_route_facts": null,
+  "outline": null,
+  "draft": null,
+  "fact_check": null,
+  "optimization": null,
+  "image_prompts": null,
+  "internal_linking": null,
+  "schema_markup": null,
+  "competitor_analysis": null,
+  "eeat": null,
+  "qa": null,
+  "humanized": null,
+  "approvals": {},
+  "history": [
+    {
+      "stage": "research",
+      "status": "failed",
+      "timestamp": "2026-07-21T07:12:18.309003Z",
+      "error": "Error code: 404 - [{'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}]"
+    }
+  ],
+  "created_at": "2026-07-21T07:12:05.642597Z",
+  "updated_at": "2026-07-21T07:12:05.642609Z"
+}

@@ -1,0 +1,1 @@
+console.log("SEO Report Loaded");

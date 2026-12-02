@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ title }}</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI SEO Audit Agent</h1>
+
+    <p>Analyze any website and generate a complete SEO Audit Report.</p>
+
+    <div class="search-box">
+
+        <input
+            id="url"
+            type="text"
+            placeholder="https://example.com"
+            autocomplete="off"
+        >
+
+        <button id="analyze">
+
+            Analyze Website
+
+        </button>
+
+    </div>
+
+    <div id="loading" style="display:none;">
+
+        <h3>Running SEO Audit...</h3>
+
+        <p>Please wait while we crawl and analyze the website.</p>
+
+    </div>
+
+    <div id="result"></div>
+
+    <hr>
+
+    <h2>Compare Against Competitors</h2>
+
+    <p>Enter your site plus any competitors, one URL per line. The first line is treated as your site.</p>
+
+    <div class="search-box">
+
+        <textarea
+            id="batch-urls"
+            rows="5"
+            style="width:100%;"
+            placeholder="https://yoursite.com&#10;https://competitor1.com&#10;https://competitor2.com"
+        ></textarea>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+            id="batch-label"
+            type="text"
+            placeholder="Label for this comparison (optional)"
+            autocomplete="off"
+        >
+
+        <button id="analyze-batch">
+
+            Run Batch Audit
+
+        </button>
+
+    </div>
+
+    <div id="batch-loading" style="display:none;">
+
+        <h3>Auditing all sites...</h3>
+
+        <p>This runs several crawls in parallel and can take a minute or two.</p>
+
+    </div>
+
+    <div id="batch-result"></div>
+
+</div>
+
+<script src="/static/js/app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment
+.env
+.env.example
+
+# Node
+node_modules/
+dashboard-frontend/node_modules/
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+
+# Runs
+runs/*.tmp
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+auth_users.json

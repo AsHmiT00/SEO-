@@ -1,0 +1,499 @@
+{
+  "origin_iata": "BOG",
+  "destination_iata": "MIA",
+  "direct_flights_confirmed": true,
+  "observations": [
+    {
+      "airline_name": "LATAM Cargo",
+      "airline_iata": "UC",
+      "flight_number": "UC1501",
+      "scheduled_departure": "2026-07-20T00:20:00Z",
+      "scheduled_arrival": "2026-07-20T04:29:00Z",
+      "duration_minutes": 249
+    },
+    {
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "flight_number": "LA4400",
+      "scheduled_departure": "2026-07-20T08:40:00Z",
+      "scheduled_arrival": "2026-07-20T13:35:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "Virgin Atlantic",
+      "airline_iata": "VS",
+      "flight_number": "VS7751",
+      "scheduled_departure": "2026-07-20T08:40:00Z",
+      "scheduled_arrival": "2026-07-20T13:35:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "Delta Air Lines",
+      "airline_iata": "DL",
+      "flight_number": "DL6058",
+      "scheduled_departure": "2026-07-20T08:40:00Z",
+      "scheduled_arrival": "2026-07-20T13:35:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "flight_number": "LA4402",
+      "scheduled_departure": "2026-07-20T08:30:00Z",
+      "scheduled_arrival": "2026-07-20T13:15:00Z",
+      "duration_minutes": 285
+    },
+    {
+      "airline_name": "avianca Cargo",
+      "airline_iata": "QT",
+      "flight_number": "QT4028",
+      "scheduled_departure": "2026-07-20T07:55:00Z",
+      "scheduled_arrival": "2026-07-20T11:19:00Z",
+      "duration_minutes": 204
+    },
+    {
+      "airline_name": "avianca",
+      "airline_iata": "AV",
+      "flight_number": "AV126",
+      "scheduled_departure": "2026-07-20T07:35:00Z",
+      "scheduled_arrival": "2026-07-20T12:25:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "TAP Air Portugal",
+      "airline_iata": "TP",
+      "flight_number": "TP7316",
+      "scheduled_departure": "2026-07-20T07:35:00Z",
+      "scheduled_arrival": "2026-07-20T12:25:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "GOL",
+      "airline_iata": "G3",
+      "flight_number": "G36652",
+      "scheduled_departure": "2026-07-20T07:35:00Z",
+      "scheduled_arrival": "2026-07-20T12:25:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "Alitalia",
+      "airline_iata": "AZ",
+      "flight_number": "AZ2895",
+      "scheduled_departure": "2026-07-20T07:35:00Z",
+      "scheduled_arrival": "2026-07-20T12:25:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "American Airlines",
+      "airline_iata": "AA",
+      "flight_number": "AA1130",
+      "scheduled_departure": "2026-07-20T06:30:00Z",
+      "scheduled_arrival": "2026-07-20T11:36:00Z",
+      "duration_minutes": 306
+    },
+    {
+      "airline_name": "LATAM Cargo",
+      "airline_iata": "UC",
+      "flight_number": "UC8503",
+      "scheduled_departure": "2026-07-20T04:05:00Z",
+      "scheduled_arrival": "2026-07-20T08:50:00Z",
+      "duration_minutes": 285
+    },
+    {
+      "airline_name": "avianca Cargo",
+      "airline_iata": "QT",
+      "flight_number": "QT4016",
+      "scheduled_departure": "2026-07-20T01:32:00Z",
+      "scheduled_arrival": "2026-07-20T05:22:00Z",
+      "duration_minutes": 230
+    },
+    {
+      "airline_name": "avianca Cargo",
+      "airline_iata": "QT",
+      "flight_number": "QT4210",
+      "scheduled_departure": "2026-07-19T23:10:00Z",
+      "scheduled_arrival": "2026-07-20T03:17:00Z",
+      "duration_minutes": 247
+    },
+    {
+      "airline_name": "DHL Air",
+      "airline_iata": "D0",
+      "flight_number": "D0272",
+      "scheduled_departure": "2026-07-19T22:42:00Z",
+      "scheduled_arrival": "2026-07-20T02:42:00Z",
+      "duration_minutes": 240
+    },
+    {
+      "airline_name": "avianca",
+      "airline_iata": "AV",
+      "flight_number": "AV8",
+      "scheduled_departure": "2026-07-19T22:55:00Z",
+      "scheduled_arrival": "2026-07-20T03:45:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "United Airlines",
+      "airline_iata": "UA",
+      "flight_number": "UA6699",
+      "scheduled_departure": "2026-07-19T22:55:00Z",
+      "scheduled_arrival": "2026-07-20T03:45:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "GOL",
+      "airline_iata": "G3",
+      "flight_number": "G36654",
+      "scheduled_departure": "2026-07-19T22:55:00Z",
+      "scheduled_arrival": "2026-07-20T03:45:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "Qatar Airways",
+      "airline_iata": "QR",
+      "flight_number": "QR8175",
+      "scheduled_departure": "2026-07-19T22:05:00Z",
+      "scheduled_arrival": "2026-07-20T02:55:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "avianca",
+      "airline_iata": "AV",
+      "flight_number": "AV6",
+      "scheduled_departure": "2026-07-19T18:40:00Z",
+      "scheduled_arrival": "2026-07-19T23:30:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "United Airlines",
+      "airline_iata": "UA",
+      "flight_number": "UA6698",
+      "scheduled_departure": "2026-07-19T18:40:00Z",
+      "scheduled_arrival": "2026-07-19T23:30:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "TAP Air Portugal",
+      "airline_iata": "TP",
+      "flight_number": "TP7306",
+      "scheduled_departure": "2026-07-19T18:40:00Z",
+      "scheduled_arrival": "2026-07-19T23:30:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "GOL",
+      "airline_iata": "G3",
+      "flight_number": "G36655",
+      "scheduled_departure": "2026-07-19T18:40:00Z",
+      "scheduled_arrival": "2026-07-19T23:30:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "Kalitta Air",
+      "airline_iata": "K4",
+      "flight_number": "K4866",
+      "scheduled_departure": "2026-07-19T08:40:00Z",
+      "scheduled_arrival": "2026-07-19T12:42:00Z",
+      "duration_minutes": 242
+    },
+    {
+      "airline_name": "Turkish Airlines",
+      "airline_iata": "TK",
+      "flight_number": "TK6438",
+      "scheduled_departure": "2026-07-19T17:35:00Z",
+      "scheduled_arrival": "2026-07-19T22:20:00Z",
+      "duration_minutes": 285
+    },
+    {
+      "airline_name": "Emirates",
+      "airline_iata": "EK",
+      "flight_number": "EK214",
+      "scheduled_departure": "2026-07-19T17:15:00Z",
+      "scheduled_arrival": "2026-07-19T21:50:00Z",
+      "duration_minutes": 275
+    },
+    {
+      "airline_name": "avianca Cargo",
+      "airline_iata": "QT",
+      "flight_number": "QT4014",
+      "scheduled_departure": "2026-07-19T16:49:00Z",
+      "scheduled_arrival": "2026-07-19T20:39:00Z",
+      "duration_minutes": 230
+    },
+    {
+      "airline_name": "avianca Cargo",
+      "airline_iata": "QT",
+      "flight_number": "QT4000",
+      "scheduled_departure": "2026-07-19T15:18:00Z",
+      "scheduled_arrival": "2026-07-19T19:08:00Z",
+      "duration_minutes": 230
+    },
+    {
+      "airline_name": "Virgin Atlantic",
+      "airline_iata": "VS",
+      "flight_number": "VS7753",
+      "scheduled_departure": "2026-07-19T11:00:00Z",
+      "scheduled_arrival": "2026-07-19T15:55:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "Delta Air Lines",
+      "airline_iata": "DL",
+      "flight_number": "DL6080",
+      "scheduled_departure": "2026-07-19T11:00:00Z",
+      "scheduled_arrival": "2026-07-19T15:55:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "DHL Air",
+      "airline_iata": "D0",
+      "flight_number": "D02248",
+      "scheduled_departure": "2026-07-19T05:46:00Z",
+      "scheduled_arrival": "2026-07-19T10:00:00Z",
+      "duration_minutes": 254
+    },
+    {
+      "airline_name": "American Airlines",
+      "airline_iata": "AA",
+      "flight_number": "AA916",
+      "scheduled_departure": "2026-07-19T14:10:00Z",
+      "scheduled_arrival": "2026-07-19T19:17:00Z",
+      "duration_minutes": 307
+    },
+    {
+      "airline_name": "Atlas Air",
+      "airline_iata": "5Y",
+      "flight_number": "5Y79",
+      "scheduled_departure": "2026-07-19T14:00:00Z",
+      "scheduled_arrival": "2026-07-19T17:45:00Z",
+      "duration_minutes": 225
+    },
+    {
+      "airline_name": "avianca",
+      "airline_iata": "AV",
+      "flight_number": "AV4",
+      "scheduled_departure": "2026-07-19T13:15:00Z",
+      "scheduled_arrival": "2026-07-19T18:05:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "United Airlines",
+      "airline_iata": "UA",
+      "flight_number": "UA6655",
+      "scheduled_departure": "2026-07-19T13:15:00Z",
+      "scheduled_arrival": "2026-07-19T18:05:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "TAP Air Portugal",
+      "airline_iata": "TP",
+      "flight_number": "TP7308",
+      "scheduled_departure": "2026-07-19T13:15:00Z",
+      "scheduled_arrival": "2026-07-19T18:05:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "GOL",
+      "airline_iata": "G3",
+      "flight_number": "G36653",
+      "scheduled_departure": "2026-07-19T13:15:00Z",
+      "scheduled_arrival": "2026-07-19T18:05:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "Star Peru",
+      "airline_iata": "2I",
+      "flight_number": "2I7715",
+      "scheduled_departure": "2026-07-19T03:52:00Z",
+      "scheduled_arrival": "2026-07-19T08:01:00Z",
+      "duration_minutes": 249
+    },
+    {
+      "airline_name": "American Airlines",
+      "airline_iata": "AA",
+      "flight_number": "AA1126",
+      "scheduled_departure": "2026-07-19T12:20:00Z",
+      "scheduled_arrival": "2026-07-19T17:23:00Z",
+      "duration_minutes": 303
+    },
+    {
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "flight_number": "LA4402",
+      "scheduled_departure": "2026-07-19T11:00:00Z",
+      "scheduled_arrival": "2026-07-19T15:55:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "LATAM Cargo",
+      "airline_iata": "UC",
+      "flight_number": "UC3601",
+      "scheduled_departure": "2026-07-19T10:50:00Z",
+      "scheduled_arrival": "2026-07-19T15:35:00Z",
+      "duration_minutes": 285
+    },
+    {
+      "airline_name": "LATAM Cargo",
+      "airline_iata": "UC",
+      "flight_number": "UC2548",
+      "scheduled_departure": "2026-07-19T10:35:00Z",
+      "scheduled_arrival": "2026-07-19T15:20:00Z",
+      "duration_minutes": 285
+    },
+    {
+      "airline_name": "LATAM Cargo",
+      "airline_iata": "UC",
+      "flight_number": "UC8478",
+      "scheduled_departure": "2026-07-19T10:05:00Z",
+      "scheduled_arrival": "2026-07-19T14:50:00Z",
+      "duration_minutes": 285
+    },
+    {
+      "airline_name": "Private owner",
+      "airline_iata": null,
+      "flight_number": "1166",
+      "scheduled_departure": "2026-07-19T00:03:00Z",
+      "scheduled_arrival": "2026-07-19T04:20:00Z",
+      "duration_minutes": 257
+    },
+    {
+      "airline_name": "LATAM Airlines",
+      "airline_iata": "LA",
+      "flight_number": "LA4400",
+      "scheduled_departure": "2026-07-19T08:40:00Z",
+      "scheduled_arrival": "2026-07-19T13:35:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "Virgin Atlantic",
+      "airline_iata": "VS",
+      "flight_number": "VS7751",
+      "scheduled_departure": "2026-07-19T08:40:00Z",
+      "scheduled_arrival": "2026-07-19T13:35:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "Delta Air Lines",
+      "airline_iata": "DL",
+      "flight_number": "DL6076",
+      "scheduled_departure": "2026-07-19T08:40:00Z",
+      "scheduled_arrival": "2026-07-19T13:35:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "Atlas Air",
+      "airline_iata": "5Y",
+      "flight_number": "5Y80",
+      "scheduled_departure": "2026-07-19T08:10:00Z",
+      "scheduled_arrival": "2026-07-19T13:05:00Z",
+      "duration_minutes": 295
+    },
+    {
+      "airline_name": "avianca",
+      "airline_iata": "AV",
+      "flight_number": "AV126",
+      "scheduled_departure": "2026-07-19T07:35:00Z",
+      "scheduled_arrival": "2026-07-19T12:25:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "TAP Air Portugal",
+      "airline_iata": "TP",
+      "flight_number": "TP7316",
+      "scheduled_departure": "2026-07-19T07:35:00Z",
+      "scheduled_arrival": "2026-07-19T12:25:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "GOL",
+      "airline_iata": "G3",
+      "flight_number": "G36652",
+      "scheduled_departure": "2026-07-19T07:35:00Z",
+      "scheduled_arrival": "2026-07-19T12:25:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "Alitalia",
+      "airline_iata": "AZ",
+      "flight_number": "AZ2895",
+      "scheduled_departure": "2026-07-19T07:35:00Z",
+      "scheduled_arrival": "2026-07-19T12:25:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "American Airlines",
+      "airline_iata": "AA",
+      "flight_number": "AA1130",
+      "scheduled_departure": "2026-07-19T06:30:00Z",
+      "scheduled_arrival": "2026-07-19T11:36:00Z",
+      "duration_minutes": 306
+    },
+    {
+      "airline_name": "Amerijet International",
+      "airline_iata": "M6",
+      "flight_number": "M64712",
+      "scheduled_departure": "2026-07-19T06:05:00Z",
+      "scheduled_arrival": "2026-07-19T10:55:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "Ethiopian Airlines",
+      "airline_iata": "ET",
+      "flight_number": "ET3518",
+      "scheduled_departure": "2026-07-19T05:15:00Z",
+      "scheduled_arrival": "2026-07-19T10:05:00Z",
+      "duration_minutes": 290
+    },
+    {
+      "airline_name": "UPS",
+      "airline_iata": "5X",
+      "flight_number": "5X421",
+      "scheduled_departure": "2026-07-19T04:10:00Z",
+      "scheduled_arrival": "2026-07-19T08:16:00Z",
+      "duration_minutes": 246
+    },
+    {
+      "airline_name": "LATAM Cargo",
+      "airline_iata": "UC",
+      "flight_number": "UC2534",
+      "scheduled_departure": "2026-07-19T01:35:00Z",
+      "scheduled_arrival": "2026-07-19T06:20:00Z",
+      "duration_minutes": 285
+    },
+    {
+      "airline_name": "UPS",
+      "airline_iata": "5X",
+      "flight_number": "5X359",
+      "scheduled_departure": "2026-07-19T00:45:00Z",
+      "scheduled_arrival": "2026-07-19T05:08:00Z",
+      "duration_minutes": 263
+    }
+  ],
+  "distinct_airlines": [
+    "Alitalia",
+    "American Airlines",
+    "Amerijet International",
+    "Atlas Air",
+    "DHL Air",
+    "Delta Air Lines",
+    "Emirates",
+    "Ethiopian Airlines",
+    "GOL",
+    "Kalitta Air",
+    "LATAM Airlines",
+    "LATAM Cargo",
+    "Private owner",
+    "Qatar Airways",
+    "Star Peru",
+    "TAP Air Portugal",
+    "Turkish Airlines",
+    "UPS",
+    "United Airlines",
+    "Virgin Atlantic",
+    "avianca",
+    "avianca Cargo"
+  ],
+  "fetched_at": "2026-07-20T08:19:35.627635Z",
+  "source": "aviationstack",
+  "degraded_mode": false,
+  "notes": null
+}

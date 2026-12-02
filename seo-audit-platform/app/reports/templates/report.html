@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+
+        SEO Audit Report
+
+    </title>
+
+    <!-- Main Stylesheet -->
+
+    <link
+        rel="stylesheet"
+        href="assets/style.css"
+    >
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- ================================================= -->
+    <!-- MAIN CONTAINER -->
+    <!-- ================================================= -->
+
+    <div class="container">
+
+        <!-- ============================================= -->
+        <!-- HEADER -->
+        <!-- ============================================= -->
+
+        <header id="report-header">
+
+    <div class="header-left">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+        </div>
+
+        <div class="header-title">
+
+            <h1>
+
+                SEO Audit Report
+
+            </h1>
+
+            <p>
+
+                Comprehensive Technical & Content SEO Analysis
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="header-right">
+
+        <div class="header-item">
+
+            <span class="label">
+
+                Website
+
+            </span>
+
+            <span class="value">
+
+                {{ url }}
+
+            </span>
+
+        </div>
+
+        <div class="header-item">
+
+            <span class="label">
+
+                Audit Date
+
+            </span>
+
+            <span class="value">
+
+                {{ timestamp }}
+
+            </span>
+
+        </div>
+
+        <div class="header-item">
+
+            <span class="label">
+
+                Version
+
+            </span>
+
+            <span class="value">
+
+                {{ version }}
+
+            </span>
+
+        </div>
+
+        <div class="header-item">
+
+            <span class="label">
+
+                Grade
+
+            </span>
+
+            <span class="grade grade-{{ overall_grade|lower }}">
+
+                {{ overall_grade }}
+
+            </span>
+
+        </div>
+
+        <div class="header-item">
+
+            <span class="label">
+
+                Health
+
+            </span>
+
+            <span class="health">
+
+                {{ health }}
+
+            </span>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+        <!-- ============================================= -->
+        <!-- EXECUTIVE SUMMARY -->
+        <!-- ============================================= -->
+
+        <section id="executive-summary">
+
+    <div class="hero-card">
+
+        <div class="score-container">
+
+            <div class="score-circle">
+
+                <span class="score-number">
+
+                    {{ overall_score }}
+
+                </span>
+
+                <span class="score-label">
+
+                    /100
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="hero-details">
+
+            <h2>
+
+                Overall SEO Health
+
+            </h2>
+
+            <div class="hero-grade">
+
+                Grade
+
+                <span class="grade grade-{{ overall_grade|lower }}">
+
+                    {{ overall_grade }}
+
+                </span>
+
+            </div>
+
+            <div class="hero-health">
+
+                {{ health }}
+
+            </div>
+
+            <div class="progress-wrapper">
+
+                <div class="progress-bar">
+
+                    <div
+                        class="progress-fill"
+                        style="width: {{ overall_score }}%;"
+                    ></div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-description">
+
+                Your website has been analyzed using
+
+                <strong>
+
+                    {{ summary.total_analyzers }}
+
+                </strong>
+
+                SEO analyzers.
+
+                <br><br>
+
+                Found
+
+                <strong>
+
+                    {{ summary.total_issues }}
+
+                </strong>
+
+                issues and generated
+
+                <strong>
+
+                    {{ summary.total_recommendations }}
+
+                </strong>
+
+                optimization recommendations.
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ============================================= -->
+        <!-- KPI CARDS -->
+        <!-- ============================================= -->
+
+        <section id="kpi-cards">
+        <section id="kpi-cards">
+
+
+        <div class="kpi-card">
+
+            <h3>Overall Score</h3>
+
+            <div class="kpi-value">
+
+                {{ overall_score }}
+
+            </div>
+
+        </div>
+
+        <div class="kpi-card">
+
+            <h3>Total Issues</h3>
+
+            <div class="kpi-value">
+
+                {{ summary.total_issues }}
+
+            </div>
+
+        </div>
+
+        <div class="kpi-card">
+
+            <h3>Passed Checks</h3>
+
+            <div class="kpi-value">
+
+                {{ summary.passed }}
+
+            </div>
+
+        </div>
+
+        <div class="kpi-card">
+
+            <h3>Recommendations</h3>
+
+            <div class="kpi-value">
+
+                {{ summary.total_recommendations }}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ============================================= -->
+        <!-- CATEGORY SCORES -->
+        <!-- ============================================= -->
+
+        <section id="category-scores">
+
+    <h2 class="section-title">
+
+        Category Scores
+
+    </h2>
+
+    <div class="category-grid">
+
+        {% for category, score in category_scores.items() %}
+
+        <div class="category-card">
+
+            <div class="category-header">
+
+                <span>
+
+                    {{ category }}
+
+                </span>
+
+                <strong>
+
+                    {{ score }}
+
+                </strong>
+
+            </div>
+
+            <div class="category-progress">
+
+                <div
+                    class="category-progress-fill"
+                    style="width: {{ score }}%;"
+                ></div>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+        <!-- ============================================= -->
+        <!-- ANALYZER RESULTS -->
+        <!-- ============================================= -->
+
+        <section id="analyzer-results">
+
+    <h2 class="section-title">
+
+        Analyzer Results
+
+    </h2>
+
+    <div class="analyzer-grid">
+
+        {% for analyzer_name, result in analyzer_results.items() %}
+
+        <div class="analyzer-card">
+
+            <div class="analyzer-top">
+
+                <h3>
+
+                    {{ result.analyzer }}
+
+                </h3>
+
+                <span class="status status-{{ result.status|lower }}">
+
+                    {{ result.status }}
+
+                </span>
+
+            </div>
+
+            <div class="score-row">
+
+                <span>
+
+                    Score
+
+                </span>
+
+                <strong>
+
+                    {{ result.score }}/100
+
+                </strong>
+
+            </div>
+
+            <div class="progress">
+
+                <div
+                    class="progress-fill"
+                    style="width: {{ result.score }}%;"
+                ></div>
+
+            </div>
+
+            <div class="analyzer-summary">
+
+                <div>
+
+                    <strong>
+
+                        {{ result.issues|length }}
+
+                    </strong>
+
+                    Issues
+
+                </div>
+
+                <div>
+
+                    <strong>
+
+                        {{ result.recommendations|length }}
+
+                    </strong>
+
+                    Recommendations
+
+                </div>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+        <!-- ============================================= -->
+        <!-- ISSUES -->
+        <!-- ============================================= -->
+
+        <section id="issues">
+
+    <h2 class="section-title">
+
+        Critical Issues
+
+    </h2>
+
+    <table class="issue-table">
+
+        <thead>
+
+            <tr>
+
+                <th>Severity</th>
+
+                <th>Analyzer</th>
+
+                <th>Issue</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            {% for issue in top_issues %}
+
+            <tr>
+
+                <td>
+
+                    <span class="severity severity-{{ issue.severity|lower }}">
+
+                        {{ issue.severity }}
+
+                    </span>
+
+                </td>
+
+                <td>
+
+                    {{ issue.analyzer }}
+
+                </td>
+
+                <td>
+
+                    {{ issue.issue }}
+
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</section>
+
+
+        <!-- ============================================= -->
+        <!-- RECOMMENDATIONS -->
+        <!-- ============================================= -->
+
+        <section id="recommendations">
+
+    <h2 class="section-title">
+
+        Recommendations
+
+    </h2>
+
+    <table class="recommendation-table">
+
+        <thead>
+
+            <tr>
+
+                <th>Analyzer</th>
+
+                <th>Recommendation</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            {% for recommendation in top_recommendations %}
+
+            <tr>
+
+                <td>
+
+                    {{ recommendation.analyzer }}
+
+                </td>
+
+                <td>
+
+                    {{ recommendation.recommendation }}
+
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</section>
+
+
+        <!-- ============================================= -->
+        <!-- KEYWORD ANALYSIS -->
+        <!-- ============================================= -->
+
+        <section id="keyword-analysis">
+
+    <h2 class="section-title">
+
+        Keyword Analysis
+
+    </h2>
+
+    <div class="keyword-grid">
+
+        <!-- Primary Keyword -->
+
+        <div class="keyword-card">
+
+            <h3>
+
+                Primary Keyword
+
+            </h3>
+
+            <p>
+
+                {{ ai_context.primary_keyword }}
+
+            </p>
+
+        </div>
+
+        <!-- Search Intent -->
+
+        <div class="keyword-card">
+
+            <h3>
+
+                Search Intent
+
+            </h3>
+
+            <p>
+
+                {{ ai_context.intent.intent }}
+
+            </p>
+
+        </div>
+
+        <!-- Secondary Keywords -->
+
+        <div class="keyword-card keyword-full">
+
+            <h3>
+
+                Secondary Keywords
+
+            </h3>
+
+            <div class="keyword-tags">
+
+                {% for keyword in ai_context.secondary_keywords %}
+
+                <span class="keyword-tag">
+
+                    {{ keyword }}
+
+                </span>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+        <!-- Named Entities -->
+
+        <div class="keyword-card keyword-full">
+
+            <h3>
+
+                Named Entities
+
+            </h3>
+
+            {% if ai_context.entities %}
+
+                <div class="keyword-tags">
+
+                    {% for entity, count in ai_context.entities.items() %}
+
+                    <span class="keyword-tag">
+
+                        {{ entity }} ({{ count }})
+
+                    </span>
+
+                    {% endfor %}
+
+                </div>
+
+            {% else %}
+
+                <p>
+
+                    No named entities detected.
+
+                </p>
+
+            {% endif %}
+
+        </div>
+
+        <!-- Topics -->
+
+        <div class="keyword-card keyword-full">
+
+            <h3>
+
+                Top Topics
+
+            </h3>
+
+            <div class="keyword-tags">
+
+                {% for topic, score in ai_context.topics %}
+
+                <span class="keyword-tag">
+
+                    {{ topic }}
+
+                </span>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- ============================================= -->
+        <!-- PAGE STATISTICS -->
+        <!-- ============================================= -->
+
+        <section id="statistics">
+
+    <h2 class="section-title">
+
+        Page Statistics
+
+    </h2>
+
+    <div class="statistics-grid">
+
+        <div class="stat-card">
+            <h3>Word Count</h3>
+            <div class="stat-value">{{ statistics.word_count }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Paragraphs</h3>
+            <div class="stat-value">{{ statistics.paragraph_count }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Images</h3>
+            <div class="stat-value">{{ statistics.image_count }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Internal Links</h3>
+            <div class="stat-value">{{ statistics.internal_links }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>External Links</h3>
+            <div class="stat-value">{{ statistics.external_links }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Tables</h3>
+            <div class="stat-value">{{ statistics.table_count }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Lists</h3>
+            <div class="stat-value">{{ statistics.list_count }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Buttons</h3>
+            <div class="stat-value">{{ statistics.button_count }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Forms</h3>
+            <div class="stat-value">{{ statistics.form_count }}</div>
+        </div>
+
+    </div>
+
+</section>
+        <section id="ai-summary">
+
+    <h2 class="section-title">
+
+        AI SEO Summary
+
+    </h2>
+
+    <div class="ai-summary-card">
+
+        {% if metadata.executive_summary %}
+
+            <p>
+
+                <strong>Overall Score:</strong>
+
+                {{ metadata.executive_summary.overall_score }}
+
+            </p>
+
+            <p>
+
+                <strong>Grade:</strong>
+
+                {{ metadata.executive_summary.grade }}
+
+            </p>
+
+            <p>
+
+                <strong>SEO Health:</strong>
+
+                {{ metadata.executive_summary.health }}
+
+            </p>
+
+            <p>
+
+                <strong>Total Issues:</strong>
+
+                {{ metadata.executive_summary.issues }}
+
+            </p>
+
+            <p>
+
+                <strong>Recommendations:</strong>
+
+                {{ metadata.executive_summary.recommendations }}
+
+            </p>
+
+        {% else %}
+
+            <p>
+
+                AI recommendations will appear here after OpenAI integration.
+
+            </p>
+
+        {% endif %}
+
+    </div>
+
+</section>
+
+
+
+        <!-- ============================================= -->
+        <!-- FOOTER -->
+        <!-- ============================================= -->
+
+        <footer id="footer">
+
+    <div class="footer-content">
+
+        <hr>
+
+        <p>
+
+            SEO Audit Report generated automatically by the SEO AI Agent.
+
+        </p>
+
+        <p>
+
+            Version {{ version }}
+
+        </p>
+
+        <p>
+
+            Generated on {{ timestamp }}
+
+        </p>
+
+        <p>
+
+            © 2026 SEO AI Agent
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+    </div>
+
+    <!-- ================================================= -->
+    <!-- Charts -->
+    <!-- ================================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- ================================================= -->
+    <!-- Local Script -->
+    <!-- ================================================= -->
+
+    <script src="assets/script.js"></script>
+
+</body>
+
+</html>
